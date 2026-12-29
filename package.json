@@ -1,0 +1,11 @@
+{
+  "name": "liquidation-price-calculator",
+  "version": "1.0.0",
+  "description": "Liquidation price for isolated USDT-margined crypto perpetual futures (long and short), with tests.",
+  "type": "module",
+  "main": "liquidation.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["crypto", "liquidation", "liquidation price", "perpetual futures", "leverage", "calculator"],
+  "homepage": "https://coretrading.ai/tools/liquidation-price-calculator",
+  "license": "MIT"
+}
